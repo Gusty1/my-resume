@@ -1,7 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import AnimatedWrapper from '@/components/AnimatedWrapper';
 import portfolioJson from '@/data/portfolio/portfolio.json';
-import PortfolioTabs from './PortfolioTabs';
+import PortfolioList from './PortfolioList';
 
 export default async function PortfolioPage() {
   const t = await getTranslations('portfolio');
@@ -13,18 +13,9 @@ export default async function PortfolioPage() {
     altText: t(item.altText as Parameters<typeof t>[0]) || item.title,
   }));
 
-  const labels = {
-    web: t('web'),
-    android: t('android'),
-    windows: t('windows'),
-    other: t('other'),
-    prepare: t('prepare'),
-    link: t('link'),
-  };
-
   return (
     <AnimatedWrapper>
-      <PortfolioTabs items={items} labels={labels} />
+      <PortfolioList items={items} linkLabel={t('link')} />
     </AnimatedWrapper>
   );
 }

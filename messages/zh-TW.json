@@ -17,8 +17,8 @@
     "darkMode": "切換為深色模式"
   },
   "home": {
-    "summary": "{years} 年以上 Web 全端開發經驗，工作上以 C# .NET 與 Java 為主，也在專案中使用 React 與 Flutter。",
-    "intro": "重視系統的穩定與可維護性。工作之外也持續自主開發網頁、行動與桌面應用（React、Flutter、React Native、Blazor Hybrid），歡迎參考作品集。",
+    "summary": "{years} 年以上軟體開發經驗，目前在 PCB 製造業以 C# .NET 開發廠內系統，涵蓋後端、Blazor 網頁與 Flutter App。",
+    "intro": "曾獨立開發行動巡檢系統並上線使用，從 App、網頁到後端一手完成。工作之外也持續開發自己的 App 與桌面工具，歡迎參考作品集。",
     "contactEmail": "寄信聯絡我",
     "location": "台灣・桃園",
     "experience3": "CAM 工程人員",
@@ -33,9 +33,9 @@
     "categoryBackend": "後端開發",
     "categoryMobile": "行動端開發",
     "categoryOther": "其他技能 / 語言",
-    "react": "具備自主開發能力，並在實際工作專案中參與部分前端維護與功能開發。",
+    "react": "以個人專案累積開發經驗，本網站即以 React 與 Next.js 開發。",
     "java": "核心奠基語言，擁有紮實的後端開發經驗，熟悉物件導向架構。",
-    "csharp": "現職主力開發語言，專精於 .NET 生態系，負責核心商務邏輯與後端系統建置。",
+    "csharp": "現職主力開發語言，專精於 .NET 生態系，負責核心商務邏輯與後端系統建置，並以 Blazor 開發網頁。",
     "typescript": "具備深厚的 JavaScript 基礎，並持續關注與掌握 TypeScript 的強型別開發規範。",
     "flutter": "看好跨平台行動端開發趨勢而自主投入研究，目前已成功於實際工作專案中導入並落地應用。",
     "japanese": "日文能力",
@@ -47,21 +47,12 @@
     "backHome": "返回首頁"
   },
   "portfolio": {
-    "web": "網頁應用",
-    "android": "行動應用",
-    "windows": "桌面應用",
-    "other": "其他專案",
-    "prepare": "專案準備中",
     "link": "專案展示/倉庫",
-    "order_drink": "使用 React 開發的簡易線上訂飲料網頁應用。",
-    "order_drink_alt": "線上訂飲料網頁應用程式截圖，使用 React 進行前端開發。",
-    "anime_list": "使用 Flutter 開發的跨平台行動應用，提供當季新番動畫清單瀏覽功能。",
-    "anime_list_alt": "Anime List 行動應用程式截圖，使用 Flutter 打造新番瀏覽體驗。",
-    "cram_for_interview": "使用 React Native 開發的行動端專案，打造便於隨時複習的面試題庫工具。",
-    "cram_for_interview_alt": "面試題庫行動應用程式截圖，使用 React Native 進行跨平台開發。",
-    "pc_customizer": "使用 Blazor Hybrid 開發的電腦組裝輔助桌面軟體，支援任意組合配置菜單。",
-    "pc_customizer_alt": "電腦組裝小幫手桌面應用程式截圖，使用 Blazor Hybrid 架構開發。",
-    "gusty_dog": "串接 Gemini API 的 LINE 智慧對話機器人。",
-    "gusty_dog_alt": "Grayの狗 接 Gemini API 的 LINE 機器人。"
+    "anime_list": "使用 Flutter 開發的動畫資訊 App，可瀏覽各季新番並收藏作品，已上架 Google Play。",
+    "anime_list_alt": "Anime List App 截圖：動畫清單與我的收藏畫面。",
+    "pc_builder": "使用 WPF 與 .NET 10 開發的 Windows 組電腦比價工具，可建立菜單計算總價，並由 AI 助手依預算推薦配置。",
+    "pc_builder_alt": "PCBuilder 首頁截圖：依分類瀏覽電腦零件，可搜尋商品。",
+    "gusty_dog": "串接 Gemini API 的 LINE 智慧對話機器人，掃描 QR code 或點擊按鈕即可加入好友試用。",
+    "gusty_dog_alt": "加入 Grayの狗 LINE 好友的 QR code。"
   }
 }

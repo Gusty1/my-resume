@@ -17,8 +17,8 @@
     "darkMode": "Switch to dark mode"
   },
   "home": {
-    "summary": "{years}+ years of full-stack web development, working mainly with C# .NET and Java, plus React and Flutter on real projects.",
-    "intro": "I care about building stable, maintainable systems. Outside work I keep building web, mobile, and desktop apps (React, Flutter, React Native, Blazor Hybrid) — see my portfolio.",
+    "summary": "{years}+ years of software development. I currently build in-house systems for a PCB manufacturer with C# .NET, covering backends, Blazor web apps, and Flutter mobile apps.",
+    "intro": "I independently built a mobile inspection system that is now in production, from the app and web pages to the backend. Outside work I keep building my own apps and desktop tools — see my portfolio.",
     "contactEmail": "Email me",
     "location": "Taoyuan, Taiwan",
     "experience3": "CAM Engineer",
@@ -33,9 +33,9 @@
     "categoryBackend": "Backend Development",
     "categoryMobile": "Mobile Development",
     "categoryOther": "Other Skills / Languages",
-    "react": "Capable of independent development and participated in frontend maintenance and feature development in real projects.",
+    "react": "Experience built through personal projects, including this site, made with React and Next.js.",
     "java": "Core foundational language with solid backend development experience and strong object-oriented design skills.",
-    "csharp": "Primary development language in current role, specializing in the .NET ecosystem and responsible for core business logic and backend systems.",
+    "csharp": "My main language at work. I focus on the .NET ecosystem, building core business logic and backend systems, along with Blazor web apps.",
     "typescript": "Strong JavaScript foundation with continuous learning and adoption of TypeScript's type-safe development practices.",
     "flutter": "Actively studying cross-platform mobile development trends and successfully applied Flutter in real projects.",
     "japanese": "Japanese",
@@ -47,21 +47,12 @@
     "backHome": "Back to Home"
   },
   "portfolio": {
-    "web": "Web Applications",
-    "android": "Mobile Applications",
-    "windows": "Desktop Applications",
-    "other": "Other Projects",
-    "prepare": "In Preparation",
     "link": "Project Demo/Repository",
-    "order_drink": "A simple online drink ordering web app built with React.",
-    "order_drink_alt": "Screenshot of drink ordering web app built with React.",
-    "anime_list": "A cross-platform mobile app built with Flutter for browsing seasonal anime.",
-    "anime_list_alt": "Screenshot of Anime List mobile app.",
-    "cram_for_interview": "A mobile app built with React Native for reviewing interview questions anytime.",
-    "cram_for_interview_alt": "Screenshot of interview question app.",
-    "pc_customizer": "A desktop app built with Blazor Hybrid for PC configuration assistance.",
-    "pc_customizer_alt": "Screenshot of PC customizer desktop app.",
-    "gusty_dog": "A LINE chatbot integrated with Gemini API.",
-    "gusty_dog_alt": "LINE chatbot integrated with Gemini API."
+    "anime_list": "A Flutter app for browsing seasonal anime and saving favorites, available on Google Play.",
+    "anime_list_alt": "Anime List app screens: the seasonal list and saved favorites.",
+    "pc_builder": "A Windows PC-building and price comparison tool built with WPF and .NET 10. Create build lists with running totals and get budget-based suggestions from an AI assistant.",
+    "pc_builder_alt": "PCBuilder home screen: browse and search PC parts by category.",
+    "gusty_dog": "A LINE chatbot powered by the Gemini API. Scan the QR code or use the button to add it and try it out.",
+    "gusty_dog_alt": "QR code to add the Grayの狗 LINE bot."
   }
 }

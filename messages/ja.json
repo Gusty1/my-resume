@@ -17,8 +17,8 @@
     "darkMode": "ダークモードに切替"
   },
   "home": {
-    "summary": "Web フルスタック開発歴 {years} 年以上。業務では C# .NET と Java を中心に、React や Flutter も使用しています。",
-    "intro": "安定性と保守性の高いシステムづくりを大切にしています。業務外でも Web・モバイル・デスクトップアプリ（React、Flutter、React Native、Blazor Hybrid）を個人開発しています。ぜひポートフォリオもご覧ください。",
+    "summary": "ソフトウェア開発歴 {years} 年以上。現在は PCB 製造業で、C# .NET によるバックエンドから Blazor の Web 画面、Flutter アプリまで、社内システムを開発しています。",
+    "intro": "モバイル巡回点検システムを、アプリ・Web・バックエンドまで一人で開発し、現在も運用されています。業務外でも自作のアプリやデスクトップツールを開発しています。ぜひポートフォリオもご覧ください。",
     "contactEmail": "メールで連絡",
     "location": "台湾・桃園",
     "experience3": "CAMエンジニア",
@@ -33,9 +33,9 @@
     "categoryBackend": "バックエンド開発",
     "categoryMobile": "モバイル開発",
     "categoryOther": "その他スキル / 言語",
-    "react": "独立して開発が可能で、実務プロジェクトにおいてフロントエンド保守および機能開発に携わった経験があります。",
+    "react": "個人プロジェクトで開発経験を積んでおり、本サイトも React と Next.js で開発しています。",
     "java": "基盤となる言語であり、堅実なバックエンド開発経験とオブジェクト指向設計に精通しています。",
-    "csharp": "現職の主力言語であり、.NETエコシステムに精通し、コアビジネスロジックとバックエンド構築を担当しています。",
+    "csharp": "現職のメイン言語。.NET エコシステムを専門とし、コアとなる業務ロジックとバックエンドの構築に加え、Blazor による Web 開発も担当しています。",
     "typescript": "JavaScriptの基礎が強く、TypeScriptの型安全な開発にも継続的に取り組んでいます。",
     "flutter": "クロスプラットフォーム開発の将来性を見据えて学習し、実務プロジェクトにも導入しています。",
     "japanese": "日本語",
@@ -47,21 +47,12 @@
     "backHome": "ホームに戻る"
   },
   "portfolio": {
-    "web": "Webアプリ",
-    "android": "モバイルアプリ",
-    "windows": "デスクトップアプリ",
-    "other": "その他プロジェクト",
-    "prepare": "準備中",
     "link": "プロジェクト / リポジトリ",
-    "order_drink": "Reactで開発した簡単なドリンク注文Webアプリ。",
-    "order_drink_alt": "Reactで開発したドリンク注文アプリの画面。",
-    "anime_list": "Flutterで開発したクロスプラットフォームアプリで、季節アニメ一覧を閲覧可能。",
-    "anime_list_alt": "アニメ一覧アプリの画面。",
-    "cram_for_interview": "React Nativeで開発した面接問題復習用アプリ。",
-    "cram_for_interview_alt": "面接問題アプリの画面。",
-    "pc_customizer": "Blazor Hybridで開発したPC構成支援デスクトップアプリ。",
-    "pc_customizer_alt": "PC構成アプリの画面。",
-    "gusty_dog": "Gemini APIと連携したLINEチャットボット。",
-    "gusty_dog_alt": "LINEチャットボットの画面。"
+    "anime_list": "各シーズンのアニメ一覧の閲覧やお気に入り登録ができるFlutterアプリ。Google Playで公開中。",
+    "anime_list_alt": "Anime Listアプリの画面：アニメ一覧とお気に入り。",
+    "pc_builder": "WPFと.NET 10で開発したWindows向けのPC構成・価格比較ツール。構成リストの合計金額を計算でき、AIアシスタントが予算に応じた構成を提案します。",
+    "pc_builder_alt": "PCBuilderのホーム画面。カテゴリ別にPCパーツを閲覧・検索できます。",
+    "gusty_dog": "Gemini APIと連携したLINEチャットボット。QRコードの読み取り、またはボタンから友だち追加してお試しいただけます。",
+    "gusty_dog_alt": "Grayの狗をLINEの友だちに追加するQRコード。"
   }
 }

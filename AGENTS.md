@@ -43,7 +43,7 @@ my-resume/
 │   │   │                       #   whose openGraph object would otherwise override it)
 │   │   ├── portfolio/
 │   │   │   ├── page.tsx        # Portfolio page (Server Component)
-│   │   │   ├── PortfolioTabs.tsx   # Tabs: Web / Mobile / Desktop / Other
+│   │   │   ├── PortfolioList.tsx   # Project card grid, in portfolio.json order (Client Component)
 │   │   │   └── PortfolioPage.module.css
 │   │   └── skill/
 │   │       ├── page.tsx        # Skill page (Server Component)
@@ -67,7 +67,7 @@ my-resume/
 │   ├── home/
 │   │   └── experience.json     # Timeline entries: { title, date }
 │   ├── portfolio/
-│   │   └── portfolio.json      # Projects: { title, description, altText, link, image, type, tags }
+│   │   └── portfolio.json      # Projects: { title, description, altText, link, image, tags }
 │   └── skill/
 │       └── skill.json          # Skills: { title, icon, description, category }
 │
@@ -83,7 +83,7 @@ my-resume/
 ├── public/
 │   ├── favicon.svg
 │   └── images/
-│       ├── portfolio/          # 6 project screenshots
+│       ├── portfolio/          # Project images
 │       └── musashi.png         # Sakana Widget character
 │
 ├── middleware.ts               # next-intl i18n routing interceptor
@@ -224,7 +224,6 @@ interface PortfolioEntry {
   altText: string;     // Translation key for the image alt text
   link: string;        // URL, or "" if not publicly available (button is hidden)
   image: string;       // Image path under /public/images/portfolio/
-  type: 'web' | 'android' | 'windows' | 'other'; // Tab category
   tags: string[];      // Tech badges (proper nouns, not translated) — keep accurate to the repo
 }
 ```
@@ -325,7 +324,7 @@ import experienceJson from '@/data/home/experience.json';
 
 ### Add a new portfolio project
 
-1. Add entry to `data/portfolio/portfolio.json`
+1. Add entry to `data/portfolio/portfolio.json` (shown in array order)
 2. Add `description` and `altText` translations to all three `messages/*.json` under `portfolio`
 3. Add project image to `public/images/portfolio/`
 
