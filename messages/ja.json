@@ -50,6 +50,8 @@
     "anime_list_alt": "Anime Listアプリの画面：アニメ一覧とお気に入り。",
     "pc_builder": "WPFと.NET 10で開発したWindows向けのPC構成・価格比較ツール。構成リストの合計金額を計算でき、AIアシスタントが予算に応じた構成を提案します。",
     "pc_builder_alt": "PCBuilderのホーム画面。カテゴリ別にPCパーツを閲覧・検索できます。",
+    "grani": "ESP32製のスマホ操作ラジコンカー。C++のファームウェアとFlutterアプリで構成し、通信切断時や電池低下時は自動で停止します。",
+    "grani_alt": "ライトを点灯したGraniの側面写真と、Flutter製操作アプリの画面。",
     "gusty_dog": "Gemini APIと連携したLINEチャットボット。QRコードの読み取り、またはボタンから友だち追加してお試しいただけます。",
     "gusty_dog_alt": "Grayの狗をLINEの友だちに追加するQRコード。"
   }

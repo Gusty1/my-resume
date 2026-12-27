@@ -27,6 +27,20 @@
     ]
   },
   {
+    "title": "Grani",
+    "description": "grani",
+    "altText": "grani_alt",
+    "link": "https://github.com/Gusty1/Grani",
+    "image": "/images/portfolio/grani.webp",
+    "tags": [
+      "ESP32",
+      "C++",
+      "Arduino",
+      "Flutter",
+      "WebSocket"
+    ]
+  },
+  {
     "title": "Grayの狗",
     "description": "gusty_dog",
     "altText": "gusty_dog_alt",

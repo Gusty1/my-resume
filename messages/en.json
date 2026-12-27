@@ -48,8 +48,10 @@
     "link": "Project Demo/Repository",
     "anime_list": "A Flutter app for browsing seasonal anime and saving favorites, available on Google Play.",
     "anime_list_alt": "Anime List app screens: the seasonal list and saved favorites.",
-    "pc_builder": "A Windows PC-building and price comparison tool built with WPF and .NET 10. Create build lists with running totals and get budget-based suggestions from an AI assistant.",
+    "pc_builder": "A Windows PC-building and price tool made with WPF and .NET 10. An AI assistant suggests builds for your budget.",
     "pc_builder_alt": "PCBuilder home screen: browse and search PC parts by category.",
+    "grani": "A phone-controlled ESP32 car with C++ firmware and a Flutter app. It stops if the signal drops or the battery runs low.",
+    "grani_alt": "Side view of the Grani RC car with its lights on, next to the Flutter remote app.",
     "gusty_dog": "A LINE chatbot powered by the Gemini API. Scan the QR code or use the button to add it and try it out.",
     "gusty_dog_alt": "QR code to add the Grayの狗 LINE bot."
   }

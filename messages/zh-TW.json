@@ -50,6 +50,8 @@
     "anime_list_alt": "Anime List App 截圖：動畫清單與我的收藏畫面。",
     "pc_builder": "使用 WPF 與 .NET 10 開發的 Windows 組電腦比價工具，可建立菜單計算總價，並由 AI 助手依預算推薦配置。",
     "pc_builder_alt": "PCBuilder 首頁截圖：依分類瀏覽電腦零件，可搜尋商品。",
+    "grani": "以 ESP32 製作的手機遙控車，包含 C++ 韌體與 Flutter 遙控 App，可控制行駛與燈光，斷線或低電量時會自動停車。",
+    "grani_alt": "Grani 遙控車亮燈的側面照片，以及 Flutter 遙控 App 的操作畫面。",
     "gusty_dog": "串接 Gemini API 的 LINE 智慧對話機器人，掃描 QR code 或點擊按鈕即可加入好友試用。",
     "gusty_dog_alt": "加入 Grayの狗 LINE 好友的 QR code。"
   }
