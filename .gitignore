@@ -209,3 +209,5 @@ sketch
 # End of https://www.toptal.com/developers/gitignore/api/nextjs,visualstudiocode,node,react,vercel
 
 .claude/
+# codegraph 的本機索引
+.codegraph/

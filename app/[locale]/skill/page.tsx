@@ -1,8 +1,15 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import skillJson from '@/data/skill/skill.json';
 import SkillContent from './SkillContent';
 
-export default async function SkillPage() {
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
+
+export default async function SkillPage({ params }: Readonly<PageProps>) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   const t = await getTranslations('skill');
 
   // 在 Server Component 預先解析翻譯，避免 Client 端需要 useTranslations

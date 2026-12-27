@@ -87,7 +87,7 @@ export default function NavBtnGroup({ onLinkClick, mobile = false }: Readonly<Na
         </Button>
       )}
 
-      {/* 語言切換：從 routing.locales 動態產生，新增語言只需更新 routing.ts */}
+      {/* 語言切換：從 routing.locales 動態產生，新增語言時 localeNameKey 也要補上 */}
       <Menu trigger="click-hover" openDelay={100} closeDelay={400}>
         <Menu.Target>
           <Button

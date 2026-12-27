@@ -1,9 +1,19 @@
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import HomeContent from '@/components/Home/HomeContent';
 import { getCareerYears } from '@/constants/site';
 import experienceJson from '@/data/home/experience.json';
 
-export default async function HomePage() {
+interface PageProps {
+  params: Promise<{ locale: string }>;
+}
+
+// 頁面是預先產生的，每天重新產生一次讓年資保持正確
+export const revalidate = 86400;
+
+export default async function HomePage({ params }: Readonly<PageProps>) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   const t = await getTranslations('home');
   const tMeta = await getTranslations('meta');
 

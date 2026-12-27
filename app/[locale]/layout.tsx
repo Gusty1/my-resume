@@ -1,7 +1,8 @@
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, getTranslations } from 'next-intl/server';
+import { getMessages, getTranslations, setRequestLocale } from 'next-intl/server';
 import { ColorSchemeScript, createTheme, mantineHtmlProps, MantineProvider } from '@mantine/core';
 import { SITE_NAME, SITE_URL } from '@/constants/site';
+import { routing } from '@/i18n/routing';
 import MobileNavbar from './MobileNavbar';
 
 import '@mantine/core/styles.css';
@@ -14,6 +15,11 @@ interface RootLayoutProps {
 interface MetadataProps {
   params: Promise<{ locale: string }>;
 }
+
+// build 時就產生所有頁面：SSR 錯誤會直接讓 build 失敗，不會等到訪客打開才出現
+export const generateStaticParams = () => routing.locales.map((locale) => ({ locale }));
+// 不在 routing.locales 的網址（例如 /foo.txt）回 404
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }: MetadataProps) {
   // 在函式內部 await params 來取得 locale
@@ -49,6 +55,7 @@ const theme = createTheme({
 
 export default async function RootLayout({ children, params }: RootLayoutProps) {
   const { locale } = await params; //最新版要用await的寫法
+  setRequestLocale(locale);
   const messages = await getMessages();
 
   return (
