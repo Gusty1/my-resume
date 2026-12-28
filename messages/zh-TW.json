@@ -1,10 +1,10 @@
 {
   "meta": {
     "title": "Gray｜.NET 全端工程師",
-    "description": "Gray 的個人履歷：.NET 全端工程師，工作以 C# .NET 與 Java 為主，收錄技術技能、作品集與職涯經歷。"
+    "description": "Gray 的個人履歷：.NET 全端工程師，在 PCB 製造業開發廠內系統，收錄技能、作品集與職涯經歷。"
   },
   "navbar": {
-    "skill": "技術技能",
+    "skill": "技能",
     "portfolio": "作品集",
     "japanese": "日文",
     "chinese": "中文",
@@ -16,7 +16,7 @@
   },
   "home": {
     "summary": "{years} 年以上軟體開發經驗，目前在 PCB 製造業以 C# .NET 開發廠內系統，涵蓋後端、Blazor 網頁與 Flutter App。",
-    "intro": "曾獨立開發行動巡檢系統並上線使用，從 App、網頁到後端一手完成。工作之外也持續開發自己的 App 與桌面工具，歡迎參考作品集。",
+    "intro": "獨立開發的行動巡檢系統已上線使用，包含 App、網頁與後端。工作之外也會做自己的 App、桌面工具，還有一台 ESP32 遙控車，歡迎參考作品集。",
     "contactEmail": "寄信聯絡我",
     "location": "台灣・桃園",
     "experience3": "CAM 技術員",
@@ -29,13 +29,13 @@
   "skill": {
     "categoryFrontend": "前端開發",
     "categoryBackend": "後端開發",
-    "categoryMobile": "行動端開發",
+    "categoryMobile": "行動 App 開發",
     "categoryOther": "其他技能 / 語言",
     "react": "以個人專案累積開發經驗，本網站即以 React 與 Next.js 開發。",
-    "java": "核心奠基語言，擁有紮實的後端開發經驗，熟悉物件導向架構。",
-    "csharp": "現職主力開發語言，專精於 .NET 生態系，負責核心商務邏輯與後端系統建置，並以 Blazor 開發網頁。",
-    "typescript": "具備深厚的 JavaScript 基礎，並持續關注與掌握 TypeScript 的強型別開發規範。",
-    "flutter": "看好跨平台行動端開發趨勢而自主投入研究，目前已成功於實際工作專案中導入並落地應用。",
+    "java": "3 年以上工作經驗，使用 Spring、Hibernate 與 Servlet 開發後端。",
+    "csharp": "現職主力語言，使用 .NET Framework、ASP.NET Core Web API 與 Blazor 開發廠內系統。",
+    "typescript": "工作上使用 JavaScript，本網站則以 TypeScript 開發。",
+    "flutter": "工作上用來開發行動巡檢 App，個人專案有 Anime List 與 Grani。",
     "japanese": "日文能力",
     "japaneseDesc": "已取得日檢 N2 認證，以閱讀為主，對話經驗較少。"
   },
@@ -45,14 +45,14 @@
     "backHome": "返回首頁"
   },
   "portfolio": {
-    "link": "專案展示/倉庫",
+    "link": "查看專案",
     "anime_list": "使用 Flutter 開發的動畫資訊 App，可瀏覽各季新番並收藏作品，已上架 Google Play。",
     "anime_list_alt": "Anime List App 截圖：動畫清單與我的收藏畫面。",
     "pc_builder": "使用 WPF 與 .NET 10 開發的 Windows 組電腦比價工具，可建立菜單計算總價，並由 AI 助手依預算推薦配置。",
     "pc_builder_alt": "PCBuilder 首頁截圖：依分類瀏覽電腦零件，可搜尋商品。",
     "grani": "以 ESP32 製作的手機遙控車，包含 C++ 韌體與 Flutter 遙控 App，可控制行駛與燈光，斷線或低電量時會自動停車。",
     "grani_alt": "Grani 遙控車亮燈的側面照片，以及 Flutter 遙控 App 的操作畫面。",
-    "gusty_dog": "串接 Gemini API 的 LINE 智慧對話機器人，掃描 QR code 或點擊按鈕即可加入好友試用。",
+    "gusty_dog": "串接 Gemini API 的 LINE 聊天機器人，掃描 QR code 或點擊按鈕即可加入好友試用。",
     "gusty_dog_alt": "加入 Grayの狗 LINE 好友的 QR code。"
   }
 }

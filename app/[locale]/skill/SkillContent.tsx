@@ -96,7 +96,12 @@ export default function SkillContent({ items, categoryLabels }: Readonly<SkillCo
         {Object.entries(grouped).map(([category, skillItems]) => (
           <Box key={category}>
             <Flex align="center" gap="sm" mb="md">
-              <Badge color={categoryColorMap[category] ?? 'gray'} size="lg" variant="filled">
+              <Badge
+                color={categoryColorMap[category] ?? 'gray'}
+                size="lg"
+                variant="filled"
+                tt="none"
+              >
                 {categoryLabels[category] ?? category}
               </Badge>
               <Divider style={{ flex: 1 }} />

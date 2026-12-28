@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Gray | .NET Full-Stack Engineer",
-    "description": "Gray's resume: a .NET full-stack engineer working mainly with C# .NET and Java. Skills, portfolio, and career history."
+    "description": "Gray's resume: a .NET full-stack engineer building in-house systems for a PCB manufacturer. Skills, portfolio, and career history."
   },
   "navbar": {
     "skill": "Skills",
@@ -16,7 +16,7 @@
   },
   "home": {
     "summary": "{years}+ years of software development. I currently build in-house systems for a PCB manufacturer with C# .NET, covering backends, Blazor web apps, and Flutter mobile apps.",
-    "intro": "I independently built a mobile inspection system that is now in production, from the app and web pages to the backend. Outside work I keep building my own apps and desktop tools — see my portfolio.",
+    "intro": "The mobile inspection system I built on my own is now in production, covering the app, web pages, and backend. Outside work I also make my own apps, desktop tools, and an ESP32 remote-controlled car. Take a look at my portfolio.",
     "contactEmail": "Email me",
     "location": "Taoyuan, Taiwan",
     "experience3": "CAM Technician",
@@ -32,10 +32,10 @@
     "categoryMobile": "Mobile Development",
     "categoryOther": "Other Skills / Languages",
     "react": "Experience built through personal projects, including this site, made with React and Next.js.",
-    "java": "Core foundational language with solid backend development experience and strong object-oriented design skills.",
-    "csharp": "My main language at work. I focus on the .NET ecosystem, building core business logic and backend systems, along with Blazor web apps.",
-    "typescript": "Strong JavaScript foundation with continuous learning and adoption of TypeScript's type-safe development practices.",
-    "flutter": "Actively studying cross-platform mobile development trends and successfully applied Flutter in real projects.",
+    "java": "3+ years of work experience building backends with Spring, Hibernate, and Servlets.",
+    "csharp": "My main language at work. I use .NET Framework, ASP.NET Core Web API, and Blazor to build in-house systems.",
+    "typescript": "I use JavaScript at work; this site is written in TypeScript.",
+    "flutter": "Used at work to build a mobile inspection app, and in my own projects, Anime List and Grani.",
     "japanese": "Japanese",
     "japaneseDesc": "Passed JLPT N2. Mainly reading, with limited conversation experience."
   },
@@ -45,7 +45,7 @@
     "backHome": "Back to Home"
   },
   "portfolio": {
-    "link": "Project Demo/Repository",
+    "link": "View project",
     "anime_list": "A Flutter app for browsing seasonal anime and saving favorites, available on Google Play.",
     "anime_list_alt": "Anime List app screens: the seasonal list and saved favorites.",
     "pc_builder": "A Windows PC-building and price tool made with WPF and .NET 10. An AI assistant suggests builds for your budget.",
